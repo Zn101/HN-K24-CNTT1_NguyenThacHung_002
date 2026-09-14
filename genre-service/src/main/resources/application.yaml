@@ -1,0 +1,7 @@
+# Chỉ khai báo tên service + địa chỉ config-server tại đây.
+# TOÀN BỘ cấu hình còn lại (port, datasource, jpa, eureka...) lấy từ config-server (config-repo/genre-service.yml)
+spring:
+  application:
+    name: genre-service
+  config:
+    import: "optional:configserver:http://localhost:8888"

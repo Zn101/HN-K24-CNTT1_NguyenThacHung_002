@@ -1,0 +1,7 @@
+# Chỉ khai báo tên service + địa chỉ config-server tại đây.
+# TOÀN BỘ cấu hình còn lại (port, datasource, jpa, eureka, feign...) lấy từ config-server (config-repo/movie-service.yml)
+spring:
+  application:
+    name: movie-service
+  config:
+    import: "optional:configserver:http://localhost:8888"
